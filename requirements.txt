@@ -1,0 +1,4 @@
+quart
+playwright
+flask
+flask-socketio
